@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'TusharHomeWorkoutAndroidProject.zip'
+      - 'TusharHomeWorkout-3D-Enhanced.zip'
       - '.github/workflows/build-apk.yml'
 
 jobs:
@@ -30,7 +30,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Extract project
-        run: unzip TusharHomeWorkoutAndroidProject.zip -d extracted
+        run: unzip TusharHomeWorkout-3D-Enhanced.zip -d extracted
 
       - name: Build APK
         run: |
